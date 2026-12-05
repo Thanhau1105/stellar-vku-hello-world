@@ -1,0 +1,9 @@
+# Rust's output directory
+target
+
+# Local settings
+.soroban
+.stellar
+
+# Generated local test snapshots
+contracts/*/test_snapshots/
