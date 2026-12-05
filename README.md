@@ -4,6 +4,8 @@
 
 **Stellar Hello World — VKU EC Sample**
 
+[GitHub repository](https://github.com/Thanhau1105/stellar-vku-hello-world)
+
 ## Project Description
 
 An introductory Soroban smart contract based on the official Stellar Hello World sample. Its single function, `hello(to: String) -> Vec<String>`, returns `["Hello", to]`. For example, `hello("VKU")` returns `["Hello", "VKU"]`.
@@ -113,6 +115,8 @@ This function is read-only. A successful simulation returns the greeting without
 
 [View the contract on Stellar Expert](https://stellar.expert/explorer/testnet/contract/CBGB4WBIUZCRBPALCXRZL5RBIWEZYWSD23KKSGRBIGI6TMCACTTN3FW7)
 
+![Contract on Stellar Expert](image.png)
+
 Testnet deployments and accounts can be removed by network resets. Redeploy and update these details when needed.
 
 ## Verification on the prepared machine
@@ -121,3 +125,4 @@ Testnet deployments and accounts can be removed by network resets. Redeploy and 
 - Original unit test: 1 passed, 0 failed.
 - Testnet invocation returned ["Hello","VKU"].
 - Deployment transaction: bb1c5bcc2e130015d1d874bf998fbf3e4f455faf5b8f2cea0928c0bf05df7b23.
+
